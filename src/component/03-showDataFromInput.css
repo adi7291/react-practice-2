@@ -1,0 +1,46 @@
+.input-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-bottom: 2px dashed #999;
+  margin: 20px 0;
+}
+
+.input-container input {
+  width: 300px;
+  padding: 10px 0px 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #aaa;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+span {
+  font-size: 24px;
+  color: #999;
+  margin-bottom: 10px;
+}
+.button-container {
+  width: 100%;
+  display: flex;
+
+  flex-direction: column;
+  align-items: center;
+}
+button {
+  width: 200px;
+  padding: 15px 25px;
+  border: 0px;
+  border-radius: 10px;
+  background-color: #0d6efd;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fcf9f9f0;
+  cursor: pointer;
+}
+.error {
+  font-size: 15px;
+  text-align: left;
+  color:red
+}
