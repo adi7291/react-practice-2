@@ -167,7 +167,7 @@
 
   &::before,
   &::after {
-    content: '';
+    content: "";
     position: absolute;
     top: -4.5px;
     border: 5px solid transparent;
@@ -181,4 +181,33 @@
     right: 0;
     border-right-color: var(--border);
   }
+}
+
+.input-field {
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  min-width: 200px;
+  gap: 0;
+  margin: 3px 0px 10px 10px;
+}
+.input-field p {
+  margin: 2px;
+}
+.input-field.radio,
+.input-field.checkbox {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+}
+.radio {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.hobbies {
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
